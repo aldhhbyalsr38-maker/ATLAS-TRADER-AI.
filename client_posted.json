@@ -1,12 +1,8 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798080725.2232146,
- "post_log": [
-  1797996159.0177665
- ],
- "sent_hashes": {
-  "c464ada2518cc322": 1797996159.017673
- },
+ "last_attempt_ts": 1798103697.3762581,
+ "post_log": [],
+ "sent_hashes": {},
  "used": {
   "profile": [
    "LINK",
@@ -45,7 +41,15 @@
    "HBAR",
    "XRP",
    "ICP",
-   "SOL"
+   "SOL",
+   "GRT",
+   "OP",
+   "MANA",
+   "IMX",
+   "XLM",
+   "INJ",
+   "POL",
+   "RUNE"
   ],
   "compare": [
    "ALGO-ETC",
@@ -97,7 +101,10 @@
    "INJ-PEPE",
    "ICP-ZEC",
    "RENDER-ZEC",
-   "SHIB-TIA"
+   "SHIB-TIA",
+   "ATOM-ETH",
+   "INJ-MANA",
+   "SUI-UNI"
   ],
   "lesson": [
    14,
@@ -112,10 +119,19 @@
    32,
    29,
    16,
-   9
+   9,
+   3,
+   1,
+   12,
+   18,
+   33,
+   20
   ],
   "poll": [
-   "MEME"
+   "MEME",
+   "PAY",
+   "L1",
+   "INFRA"
   ],
   "dyk": [
    "LINK",
@@ -150,13 +166,17 @@
    "AXS",
    "FET",
    "ALGO",
-   "RUNE"
+   "RUNE",
+   "SUI",
+   "INJ",
+   "SAND"
   ],
   "category": [
-   "DEFI"
+   "DEFI",
+   "PAY"
   ]
  },
- "seq": 332,
+ "seq": 358,
  "post_history": [
   {
    "ts": 1794767220,
