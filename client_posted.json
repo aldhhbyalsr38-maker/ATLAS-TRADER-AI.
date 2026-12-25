@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798149389.1652358,
+ "last_attempt_ts": 1798164591.670373,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -15,7 +15,13 @@
    "SUI",
    "BCH",
    "POL",
-   "ATOM"
+   "ATOM",
+   "LTC",
+   "ETC",
+   "BTC",
+   "TON",
+   "XMR",
+   "LDO"
   ],
   "compare": [
    "ALGO-ETC",
@@ -78,44 +84,22 @@
    "AAVE-XMR",
    "ATOM-TON",
    "INJ-SUI",
-   "AXS-XLM"
+   "AXS-XLM",
+   "BTC-SAND",
+   "ATOM-RUNE",
+   "ADA-ICP",
+   "IMX-SOL"
   ],
   "lesson": [
-   14,
-   7,
-   15,
-   30,
-   10,
-   0,
    24,
-   27,
-   13,
-   32,
-   29,
-   16,
-   9,
-   3,
-   1,
-   12,
-   18,
-   33,
-   20,
-   5,
-   26,
    4,
-   31,
-   11,
-   28,
-   22,
-   19,
-   6,
-   25,
-   17,
-   8,
-   23
+   0
   ],
   "poll": [
-   "INFRA"
+   "INFRA",
+   "L2",
+   "AI",
+   "GAME"
   ],
   "dyk": [
    "LINK",
@@ -158,17 +142,21 @@
    "XRP",
    "ATOM",
    "DOGE",
-   "ETC"
+   "ETC",
+   "ETH",
+   "TRX",
+   "GRT"
   ],
   "category": [
    "DEFI",
    "PAY",
    "INFRA",
    "MEME",
-   "GAME"
+   "GAME",
+   "L2"
   ]
  },
- "seq": 410,
+ "seq": 436,
  "post_history": [
   {
    "ts": 1794767220,
