@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798187922.738328,
+ "last_attempt_ts": 1798215000.5465825,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -28,7 +28,13 @@
    "RENDER",
    "XRP",
    "DOGE",
-   "ARB"
+   "ARB",
+   "FET",
+   "IMX",
+   "FIL",
+   "INJ",
+   "AAVE",
+   "SHIB"
   ],
   "compare": [
    "ALGO-ETC",
@@ -100,7 +106,10 @@
    "WLD-XMR",
    "LINK-RENDER",
    "BTC-OP",
-   "BTC-LTC"
+   "BTC-LTC",
+   "AVAX-AXS",
+   "BTC-DOGE",
+   "TIA-ZEC"
   ],
   "lesson": [
    24,
@@ -112,63 +121,21 @@
    20,
    19,
    3,
-   23
+   23,
+   10,
+   14,
+   1,
+   11,
+   32,
+   30,
+   27
   ],
   "poll": [
-   "INFRA",
-   "L2",
-   "AI",
-   "GAME",
-   "MEME",
-   "DEFI"
+   "AI"
   ],
   "dyk": [
-   "LINK",
-   "BCH",
-   "TON",
-   "FIL",
-   "APT",
-   "TIA",
-   "LTC",
-   "DOT",
-   "AVAX",
-   "UNI",
-   "XMR",
-   "IMX",
-   "SHIB",
-   "ADA",
-   "HBAR",
-   "PEPE",
-   "WLD",
-   "AAVE",
-   "ICP",
-   "VET",
-   "NEAR",
-   "MANA",
-   "ARB",
-   "BTC",
-   "POL",
-   "ZEC",
-   "CRV",
-   "RENDER",
-   "OP",
-   "AXS",
-   "FET",
-   "ALGO",
-   "RUNE",
-   "SUI",
-   "INJ",
-   "SAND",
-   "BNB",
-   "XRP",
    "ATOM",
-   "DOGE",
-   "ETC",
-   "ETH",
-   "TRX",
-   "GRT",
-   "SOL",
-   "XLM"
+   "OP"
   ],
   "category": [
    "DEFI",
@@ -177,10 +144,11 @@
    "MEME",
    "GAME",
    "L2",
-   "AI"
+   "AI",
+   "L1"
   ]
  },
- "seq": 462,
+ "seq": 488,
  "post_history": [
   {
    "ts": 1794767220,
