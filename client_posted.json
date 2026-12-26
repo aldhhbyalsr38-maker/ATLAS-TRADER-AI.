@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798296123.6633234,
+ "last_attempt_ts": 1798313658.9086175,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -13,7 +13,14 @@
    "BTC",
    "LINK",
    "ARB",
-   "UNI"
+   "UNI",
+   "HBAR",
+   "FET",
+   "MANA",
+   "TIA",
+   "LTC",
+   "ADA",
+   "ZEC"
   ],
   "compare": [
    "ALGO-ETC",
@@ -104,7 +111,10 @@
    "AAVE-INJ",
    "SAND-ZEC",
    "BNB-BTC",
-   "ETH-HBAR"
+   "ETH-HBAR",
+   "TIA-VET",
+   "ALGO-ATOM",
+   "ETH-POL"
   ],
   "lesson": [
    23,
@@ -114,12 +124,21 @@
    9,
    20,
    3,
-   14
+   14,
+   24,
+   21,
+   19,
+   13,
+   18,
+   5
   ],
   "poll": [
    "INFRA",
    "L1",
-   "DEFI"
+   "DEFI",
+   "GAME",
+   "L2",
+   "PAY"
   ],
   "dyk": [
    "ATOM",
@@ -133,7 +152,10 @@
    "BTC",
    "IMX",
    "DOGE",
-   "TRX"
+   "TRX",
+   "HBAR",
+   "ALGO",
+   "LINK"
   ],
   "category": [
    "DEFI",
@@ -141,10 +163,11 @@
    "GAME",
    "AI",
    "INFRA",
-   "MEME"
+   "MEME",
+   "L1"
   ]
  },
- "seq": 592,
+ "seq": 618,
  "post_history": [
   {
    "ts": 1794767220,
