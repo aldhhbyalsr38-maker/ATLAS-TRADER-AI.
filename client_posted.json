@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798313658.9086175,
+ "last_attempt_ts": 1798327374.7896402,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -20,7 +20,14 @@
    "TIA",
    "LTC",
    "ADA",
-   "ZEC"
+   "ZEC",
+   "NEAR",
+   "GRT",
+   "ETC",
+   "INJ",
+   "LDO",
+   "DOT",
+   "XRP"
   ],
   "compare": [
    "ALGO-ETC",
@@ -114,7 +121,12 @@
    "ETH-HBAR",
    "TIA-VET",
    "ALGO-ATOM",
-   "ETH-POL"
+   "ETH-POL",
+   "GRT-TON",
+   "SAND-XMR",
+   "ETC-HBAR",
+   "LTC-XMR",
+   "HBAR-SOL"
   ],
   "lesson": [
    23,
@@ -130,7 +142,14 @@
    19,
    13,
    18,
-   5
+   5,
+   7,
+   2,
+   1,
+   33,
+   22,
+   6,
+   0
   ],
   "poll": [
    "INFRA",
@@ -138,7 +157,9 @@
    "DEFI",
    "GAME",
    "L2",
-   "PAY"
+   "PAY",
+   "MEME",
+   "AI"
   ],
   "dyk": [
    "ATOM",
@@ -155,7 +176,9 @@
    "TRX",
    "HBAR",
    "ALGO",
-   "LINK"
+   "LINK",
+   "XRP",
+   "LTC"
   ],
   "category": [
    "DEFI",
@@ -164,10 +187,11 @@
    "AI",
    "INFRA",
    "MEME",
-   "L1"
+   "L1",
+   "PAY"
   ]
  },
- "seq": 618,
+ "seq": 644,
  "post_history": [
   {
    "ts": 1794767220,
