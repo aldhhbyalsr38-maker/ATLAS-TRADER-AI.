@@ -1,13 +1,19 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798270687.4564064,
+ "last_attempt_ts": 1798296123.6633234,
  "post_log": [],
  "sent_hashes": {},
  "used": {
   "profile": [
    "XMR",
    "SHIB",
-   "TRX"
+   "TRX",
+   "ICP",
+   "SAND",
+   "BTC",
+   "LINK",
+   "ARB",
+   "UNI"
   ],
   "compare": [
    "ALGO-ETC",
@@ -94,13 +100,26 @@
    "ATOM-CRV",
    "BTC-RUNE",
    "SHIB-VET",
-   "AVAX-FET"
+   "AVAX-FET",
+   "AAVE-INJ",
+   "SAND-ZEC",
+   "BNB-BTC",
+   "ETH-HBAR"
   ],
   "lesson": [
-   23
+   23,
+   28,
+   15,
+   12,
+   9,
+   20,
+   3,
+   14
   ],
   "poll": [
-   "INFRA"
+   "INFRA",
+   "L1",
+   "DEFI"
   ],
   "dyk": [
    "ATOM",
@@ -111,16 +130,21 @@
    "UNI",
    "XLM",
    "ICP",
-   "BTC"
+   "BTC",
+   "IMX",
+   "DOGE",
+   "TRX"
   ],
   "category": [
    "DEFI",
    "L2",
    "GAME",
-   "AI"
+   "AI",
+   "INFRA",
+   "MEME"
   ]
  },
- "seq": 566,
+ "seq": 592,
  "post_history": [
   {
    "ts": 1794767220,
