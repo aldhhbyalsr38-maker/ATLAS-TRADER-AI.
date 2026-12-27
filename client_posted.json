@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798362386.780502,
+ "last_attempt_ts": 1798388196.98095,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -39,7 +39,14 @@
    "FIL",
    "ALGO",
    "ETH",
-   "ATOM"
+   "ATOM",
+   "SOL",
+   "APT",
+   "SUI",
+   "VET",
+   "RUNE",
+   "CRV",
+   "AAVE"
   ],
   "compare": [
    "ALGO-ETC",
@@ -145,42 +152,19 @@
    "FET-ZEC",
    "ARB-ICP",
    "AVAX-DOT",
-   "ETC-ZEC"
+   "ETC-ZEC",
+   "ARB-XLM",
+   "DOGE-TRX",
+   "ARB-TON",
+   "ALGO-SUI",
+   "BTC-XRP"
   ],
   "lesson": [
    23,
-   28,
-   15,
-   12,
-   9,
-   20,
-   3,
-   14,
-   24,
-   21,
-   19,
-   13,
-   18,
-   5,
-   7,
-   2,
-   1,
-   33,
-   22,
-   6,
-   0,
    27,
-   11,
-   32,
-   30,
-   34,
-   10,
-   17,
-   4,
-   16,
-   26,
-   29,
-   25
+   21,
+   28,
+   20
   ],
   "poll": [
    "L2",
@@ -188,7 +172,9 @@
    "AI",
    "L1",
    "GAME",
-   "PAY"
+   "PAY",
+   "MEME",
+   "INFRA"
   ],
   "dyk": [
    "ATOM",
@@ -213,15 +199,18 @@
    "GRT",
    "CRV",
    "SHIB",
-   "ETH"
+   "ETH",
+   "SOL",
+   "TON"
   ],
   "category": [
    "PAY",
    "MEME",
-   "INFRA"
+   "INFRA",
+   "L1"
   ]
  },
- "seq": 696,
+ "seq": 722,
  "post_history": [
   {
    "ts": 1794767220,
