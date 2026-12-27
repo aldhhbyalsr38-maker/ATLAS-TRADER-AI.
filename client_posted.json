@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798339431.0799594,
+ "last_attempt_ts": 1798362386.780502,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -33,7 +33,13 @@
    "AVAX",
    "DOGE",
    "TON",
-   "PEPE"
+   "PEPE",
+   "XLM",
+   "BCH",
+   "FIL",
+   "ALGO",
+   "ETH",
+   "ATOM"
   ],
   "compare": [
    "ALGO-ETC",
@@ -135,7 +141,11 @@
    "HBAR-SOL",
    "DOT-XMR",
    "LINK-SAND",
-   "ALGO-TON"
+   "ALGO-TON",
+   "FET-ZEC",
+   "ARB-ICP",
+   "AVAX-DOT",
+   "ETC-ZEC"
   ],
   "lesson": [
    23,
@@ -164,12 +174,21 @@
    32,
    30,
    34,
-   10
+   10,
+   17,
+   4,
+   16,
+   26,
+   29,
+   25
   ],
   "poll": [
    "L2",
    "DEFI",
-   "AI"
+   "AI",
+   "L1",
+   "GAME",
+   "PAY"
   ],
   "dyk": [
    "ATOM",
@@ -191,14 +210,18 @@
    "LTC",
    "ETC",
    "AXS",
-   "GRT"
+   "GRT",
+   "CRV",
+   "SHIB",
+   "ETH"
   ],
   "category": [
    "PAY",
-   "MEME"
+   "MEME",
+   "INFRA"
   ]
  },
- "seq": 670,
+ "seq": 696,
  "post_history": [
   {
    "ts": 1794767220,
