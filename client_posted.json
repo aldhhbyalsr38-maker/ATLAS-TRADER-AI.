@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798431383.5162406,
+ "last_attempt_ts": 1798462966.4541123,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -19,7 +19,14 @@
    "ATOM",
    "ETC",
    "WLD",
-   "VET"
+   "VET",
+   "ARB",
+   "MANA",
+   "RUNE",
+   "UNI",
+   "LDO",
+   "INJ",
+   "AAVE"
   ],
   "compare": [
    "ALGO-ETC",
@@ -141,7 +148,11 @@
    "AAVE-SAND",
    "ATOM-ICP",
    "DOT-ETH",
-   "ETC-XRP"
+   "ETC-XRP",
+   "FIL-INJ",
+   "PEPE-UNI",
+   "SUI-XLM",
+   "GRT-ICP"
   ],
   "lesson": [
    23,
@@ -168,17 +179,18 @@
    18,
    30,
    15,
-   29
+   29,
+   1,
+   10,
+   9,
+   22,
+   4,
+   5
   ],
   "poll": [
-   "L2",
-   "DEFI",
-   "AI",
    "L1",
    "PAY",
-   "GAME",
-   "INFRA",
-   "MEME"
+   "L2"
   ],
   "dyk": [
    "ATOM",
@@ -213,20 +225,15 @@
    "MANA",
    "AAVE",
    "DOT",
-   "BNB"
+   "BNB",
+   "VET",
+   "TIA"
   ],
   "category": [
-   "PAY",
-   "MEME",
-   "INFRA",
-   "L1",
-   "AI",
-   "GAME",
-   "L2",
-   "DEFI"
+   "L2"
   ]
  },
- "seq": 800,
+ "seq": 826,
  "post_history": [
   {
    "ts": 1794767220,
