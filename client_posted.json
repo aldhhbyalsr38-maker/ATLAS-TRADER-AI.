@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798417606.5591834,
+ "last_attempt_ts": 1798431383.5162406,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -13,7 +13,13 @@
    "HBAR",
    "ZEC",
    "ALGO",
-   "LTC"
+   "LTC",
+   "RENDER",
+   "DOT",
+   "ATOM",
+   "ETC",
+   "WLD",
+   "VET"
   ],
   "compare": [
    "ALGO-ETC",
@@ -131,7 +137,11 @@
    "BCH-CRV",
    "CRV-XLM",
    "BCH-ICP",
-   "ETH-TIA"
+   "ETH-TIA",
+   "AAVE-SAND",
+   "ATOM-ICP",
+   "DOT-ETH",
+   "ETC-XRP"
   ],
   "lesson": [
    23,
@@ -151,7 +161,14 @@
    34,
    8,
    31,
-   2
+   2,
+   0,
+   17,
+   19,
+   18,
+   30,
+   15,
+   29
   ],
   "poll": [
    "L2",
@@ -159,7 +176,9 @@
    "AI",
    "L1",
    "PAY",
-   "GAME"
+   "GAME",
+   "INFRA",
+   "MEME"
   ],
   "dyk": [
    "ATOM",
@@ -191,7 +210,10 @@
    "BCH",
    "POL",
    "FET",
-   "MANA"
+   "MANA",
+   "AAVE",
+   "DOT",
+   "BNB"
   ],
   "category": [
    "PAY",
@@ -200,10 +222,11 @@
    "L1",
    "AI",
    "GAME",
-   "L2"
+   "L2",
+   "DEFI"
   ]
  },
- "seq": 774,
+ "seq": 800,
  "post_history": [
   {
    "ts": 1794767220,
