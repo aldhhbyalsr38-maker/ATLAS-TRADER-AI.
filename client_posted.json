@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798462966.4541123,
+ "last_attempt_ts": 1798500142.4593925,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -26,7 +26,13 @@
    "UNI",
    "LDO",
    "INJ",
-   "AAVE"
+   "AAVE",
+   "CRV",
+   "BCH",
+   "ADA",
+   "XRP",
+   "FET",
+   "SUI"
   ],
   "compare": [
    "ALGO-ETC",
@@ -152,45 +158,23 @@
    "FIL-INJ",
    "PEPE-UNI",
    "SUI-XLM",
-   "GRT-ICP"
+   "GRT-ICP",
+   "TIA-TRX",
+   "RENDER-WLD",
+   "BCH-TIA",
+   "ATOM-AXS"
   ],
   "lesson": [
-   23,
-   27,
-   21,
-   28,
-   20,
-   3,
-   13,
-   14,
-   32,
-   12,
-   16,
-   6,
-   26,
-   11,
-   34,
-   8,
-   31,
-   2,
-   0,
+   33,
    17,
-   19,
-   18,
-   30,
-   15,
-   29,
-   1,
-   10,
-   9,
-   22,
-   4,
-   5
+   13
   ],
   "poll": [
    "L1",
    "PAY",
-   "L2"
+   "L2",
+   "DEFI",
+   "MEME"
   ],
   "dyk": [
    "ATOM",
@@ -227,13 +211,18 @@
    "DOT",
    "BNB",
    "VET",
-   "TIA"
+   "TIA",
+   "RUNE",
+   "APT",
+   "WLD"
   ],
   "category": [
-   "L2"
+   "L2",
+   "GAME",
+   "MEME"
   ]
  },
- "seq": 826,
+ "seq": 852,
  "post_history": [
   {
    "ts": 1794767220,
