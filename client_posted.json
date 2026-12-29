@@ -1,52 +1,12 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798552323.2783034,
+ "last_attempt_ts": 1798580025.988161,
  "post_log": [],
  "sent_hashes": {},
  "used": {
   "profile": [
-   "TIA",
-   "BTC",
-   "XMR",
-   "IMX",
-   "TRX",
-   "HBAR",
-   "ZEC",
-   "ALGO",
-   "LTC",
-   "RENDER",
-   "DOT",
    "ATOM",
-   "ETC",
-   "WLD",
-   "VET",
-   "ARB",
-   "MANA",
-   "RUNE",
-   "UNI",
-   "LDO",
-   "INJ",
-   "AAVE",
-   "CRV",
-   "BCH",
-   "ADA",
-   "XRP",
-   "FET",
-   "SUI",
-   "NEAR",
-   "OP",
-   "ICP",
-   "SOL",
-   "XLM",
-   "FIL",
-   "GRT",
-   "AVAX",
-   "DOGE",
-   "SAND",
-   "POL",
-   "LINK",
-   "AXS",
-   "APT"
+   "SOL"
   ],
   "compare": [
    "ALGO-ETC",
@@ -184,7 +144,10 @@
    "FET-TON",
    "AAVE-LINK",
    "ADA-ATOM",
-   "BNB-GRT"
+   "BNB-GRT",
+   "MANA-XLM",
+   "BCH-ETC",
+   "ARB-LDO"
   ],
   "lesson": [
    33,
@@ -202,11 +165,20 @@
    4,
    18,
    8,
-   27
+   27,
+   31,
+   34,
+   2,
+   28,
+   12,
+   6
   ],
   "poll": [
    "INFRA",
-   "L2"
+   "L2",
+   "AI",
+   "DEFI",
+   "MEME"
   ],
   "dyk": [
    "ATOM",
@@ -251,17 +223,22 @@
    "INJ",
    "ZEC",
    "ADA",
-   "FIL"
+   "FIL",
+   "RENDER",
+   "PEPE",
+   "SAND"
   ],
   "category": [
    "L2",
    "GAME",
    "MEME",
    "L1",
-   "PAY"
+   "PAY",
+   "DEFI",
+   "AI"
   ]
  },
- "seq": 904,
+ "seq": 930,
  "post_history": [
   {
    "ts": 1794767220,
