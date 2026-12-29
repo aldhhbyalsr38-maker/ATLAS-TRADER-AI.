@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798521379.471917,
+ "last_attempt_ts": 1798552323.2783034,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -39,7 +39,14 @@
    "SOL",
    "XLM",
    "FIL",
-   "GRT"
+   "GRT",
+   "AVAX",
+   "DOGE",
+   "SAND",
+   "POL",
+   "LINK",
+   "AXS",
+   "APT"
   ],
   "compare": [
    "ALGO-ETC",
@@ -172,7 +179,12 @@
    "ATOM-AXS",
    "SAND-VET",
    "IMX-SUI",
-   "RENDER-SOL"
+   "RENDER-SOL",
+   "APT-SOL",
+   "FET-TON",
+   "AAVE-LINK",
+   "ADA-ATOM",
+   "BNB-GRT"
   ],
   "lesson": [
    33,
@@ -183,17 +195,18 @@
    16,
    11,
    14,
-   19
+   19,
+   29,
+   32,
+   24,
+   4,
+   18,
+   8,
+   27
   ],
   "poll": [
-   "L1",
-   "PAY",
-   "L2",
-   "DEFI",
-   "MEME",
-   "GAME",
    "INFRA",
-   "AI"
+   "L2"
   ],
   "dyk": [
    "ATOM",
@@ -236,16 +249,19 @@
    "WLD",
    "SUI",
    "INJ",
-   "ZEC"
+   "ZEC",
+   "ADA",
+   "FIL"
   ],
   "category": [
    "L2",
    "GAME",
    "MEME",
-   "L1"
+   "L1",
+   "PAY"
   ]
  },
- "seq": 878,
+ "seq": 904,
  "post_history": [
   {
    "ts": 1794767220,
