@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798500142.4593925,
+ "last_attempt_ts": 1798521379.471917,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -32,7 +32,14 @@
    "ADA",
    "XRP",
    "FET",
-   "SUI"
+   "SUI",
+   "NEAR",
+   "OP",
+   "ICP",
+   "SOL",
+   "XLM",
+   "FIL",
+   "GRT"
   ],
   "compare": [
    "ALGO-ETC",
@@ -162,19 +169,31 @@
    "TIA-TRX",
    "RENDER-WLD",
    "BCH-TIA",
-   "ATOM-AXS"
+   "ATOM-AXS",
+   "SAND-VET",
+   "IMX-SUI",
+   "RENDER-SOL"
   ],
   "lesson": [
    33,
    17,
-   13
+   13,
+   26,
+   23,
+   16,
+   11,
+   14,
+   19
   ],
   "poll": [
    "L1",
    "PAY",
    "L2",
    "DEFI",
-   "MEME"
+   "MEME",
+   "GAME",
+   "INFRA",
+   "AI"
   ],
   "dyk": [
    "ATOM",
@@ -214,15 +233,19 @@
    "TIA",
    "RUNE",
    "APT",
-   "WLD"
+   "WLD",
+   "SUI",
+   "INJ",
+   "ZEC"
   ],
   "category": [
    "L2",
    "GAME",
-   "MEME"
+   "MEME",
+   "L1"
   ]
  },
- "seq": 852,
+ "seq": 878,
  "post_history": [
   {
    "ts": 1794767220,
