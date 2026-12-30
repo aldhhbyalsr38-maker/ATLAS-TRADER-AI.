@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798598056.5502977,
+ "last_attempt_ts": 1798623393.417017,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -12,7 +12,14 @@
    "VET",
    "APT",
    "PEPE",
-   "XRP"
+   "XRP",
+   "OP",
+   "ALGO",
+   "BTC",
+   "LDO",
+   "DOT",
+   "AVAX",
+   "TIA"
   ],
   "compare": [
    "ALGO-ETC",
@@ -157,7 +164,12 @@
    "BTC-SOL",
    "ETH-VET",
    "LTC-SHIB",
-   "ICP-INJ"
+   "ICP-INJ",
+   "GRT-TRX",
+   "APT-ZEC",
+   "PEPE-SAND",
+   "CRV-ICP",
+   "BTC-PEPE"
   ],
   "lesson": [
    33,
@@ -187,34 +199,30 @@
    10,
    25,
    20,
-   15
+   15,
+   5,
+   7,
+   9,
+   3,
+   30,
+   21,
+   0
   ],
   "poll": [
-   "INFRA",
-   "L2",
-   "AI",
-   "DEFI",
-   "MEME",
-   "L1",
-   "GAME",
-   "PAY"
+   "PAY",
+   "L1"
   ],
   "dyk": [
    "ALGO",
-   "ETC"
+   "ETC",
+   "WLD",
+   "VET"
   ],
   "category": [
-   "L2",
-   "GAME",
-   "MEME",
-   "L1",
-   "PAY",
-   "DEFI",
-   "AI",
-   "INFRA"
+   "DEFI"
   ]
  },
- "seq": 956,
+ "seq": 982,
  "post_history": [
   {
    "ts": 1794767220,
