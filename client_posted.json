@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798651801.7140405,
+ "last_attempt_ts": 1798673190.320314,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -25,7 +25,14 @@
    "XMR",
    "GRT",
    "DOGE",
-   "MANA"
+   "MANA",
+   "IMX",
+   "XLM",
+   "BCH",
+   "LTC",
+   "ETH",
+   "HBAR",
+   "ETC"
   ],
   "compare": [
    "ALGO-ETC",
@@ -178,7 +185,11 @@
    "BTC-PEPE",
    "BNB-ETC",
    "IMX-NEAR",
-   "ALGO-WLD"
+   "ALGO-WLD",
+   "ADA-PEPE",
+   "BTC-SHIB",
+   "BCH-GRT",
+   "NEAR-RENDER"
   ],
   "lesson": [
    17,
@@ -187,14 +198,23 @@
    21,
    6,
    29,
-   33
+   33,
+   16,
+   10,
+   15,
+   31,
+   22,
+   1
   ],
   "poll": [
    "PAY",
    "L1",
    "MEME",
    "INFRA",
-   "DEFI"
+   "DEFI",
+   "AI",
+   "GAME",
+   "L2"
   ],
   "dyk": [
    "ALGO",
@@ -203,14 +223,18 @@
    "VET",
    "BCH",
    "IMX",
-   "RUNE"
+   "RUNE",
+   "LINK",
+   "BNB"
   ],
   "category": [
    "DEFI",
-   "AI"
+   "AI",
+   "L1",
+   "INFRA"
   ]
  },
- "seq": 1008,
+ "seq": 1034,
  "post_history": [
   {
    "ts": 1794767220,
