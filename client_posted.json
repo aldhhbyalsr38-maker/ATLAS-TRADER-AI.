@@ -1,12 +1,18 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798580025.988161,
+ "last_attempt_ts": 1798598056.5502977,
  "post_log": [],
  "sent_hashes": {},
  "used": {
   "profile": [
    "ATOM",
-   "SOL"
+   "SOL",
+   "AAVE",
+   "SAND",
+   "VET",
+   "APT",
+   "PEPE",
+   "XRP"
   ],
   "compare": [
    "ALGO-ETC",
@@ -147,7 +153,11 @@
    "BNB-GRT",
    "MANA-XLM",
    "BCH-ETC",
-   "ARB-LDO"
+   "ARB-LDO",
+   "BTC-SOL",
+   "ETH-VET",
+   "LTC-SHIB",
+   "ICP-INJ"
   ],
   "lesson": [
    33,
@@ -171,62 +181,27 @@
    2,
    28,
    12,
-   6
+   6,
+   1,
+   22,
+   10,
+   25,
+   20,
+   15
   ],
   "poll": [
    "INFRA",
    "L2",
    "AI",
    "DEFI",
-   "MEME"
+   "MEME",
+   "L1",
+   "GAME",
+   "PAY"
   ],
   "dyk": [
-   "ATOM",
-   "OP",
-   "NEAR",
-   "XMR",
-   "ARB",
-   "UNI",
-   "XLM",
-   "ICP",
-   "BTC",
-   "IMX",
-   "DOGE",
-   "TRX",
-   "HBAR",
    "ALGO",
-   "LINK",
-   "XRP",
-   "LTC",
-   "ETC",
-   "AXS",
-   "GRT",
-   "CRV",
-   "SHIB",
-   "ETH",
-   "SOL",
-   "TON",
-   "LDO",
-   "BCH",
-   "POL",
-   "FET",
-   "MANA",
-   "AAVE",
-   "DOT",
-   "BNB",
-   "VET",
-   "TIA",
-   "RUNE",
-   "APT",
-   "WLD",
-   "SUI",
-   "INJ",
-   "ZEC",
-   "ADA",
-   "FIL",
-   "RENDER",
-   "PEPE",
-   "SAND"
+   "ETC"
   ],
   "category": [
    "L2",
@@ -235,10 +210,11 @@
    "L1",
    "PAY",
    "DEFI",
-   "AI"
+   "AI",
+   "INFRA"
   ]
  },
- "seq": 930,
+ "seq": 956,
  "post_history": [
   {
    "ts": 1794767220,
