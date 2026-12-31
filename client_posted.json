@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798673190.320314,
+ "last_attempt_ts": 1798689318.0558765,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -32,7 +32,13 @@
    "LTC",
    "ETH",
    "HBAR",
-   "ETC"
+   "ETC",
+   "CRV",
+   "ICP",
+   "TRX",
+   "FET",
+   "AXS",
+   "SUI"
   ],
   "compare": [
    "ALGO-ETC",
@@ -189,7 +195,11 @@
    "ADA-PEPE",
    "BTC-SHIB",
    "BCH-GRT",
-   "NEAR-RENDER"
+   "NEAR-RENDER",
+   "OP-POL",
+   "ARB-BCH",
+   "GRT-VET",
+   "AXS-BCH"
   ],
   "lesson": [
    17,
@@ -204,17 +214,18 @@
    15,
    31,
    22,
-   1
+   1,
+   13,
+   30,
+   27,
+   25,
+   7,
+   9,
+   12
   ],
   "poll": [
-   "PAY",
-   "L1",
-   "MEME",
-   "INFRA",
-   "DEFI",
-   "AI",
    "GAME",
-   "L2"
+   "INFRA"
   ],
   "dyk": [
    "ALGO",
@@ -225,16 +236,20 @@
    "IMX",
    "RUNE",
    "LINK",
-   "BNB"
+   "BNB",
+   "AAVE",
+   "HBAR",
+   "XMR"
   ],
   "category": [
    "DEFI",
    "AI",
    "L1",
-   "INFRA"
+   "INFRA",
+   "L2"
   ]
  },
- "seq": 1034,
+ "seq": 1060,
  "post_history": [
   {
    "ts": 1794767220,
