@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798689318.0558765,
+ "last_attempt_ts": 1798716334.7252133,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -38,7 +38,14 @@
    "TRX",
    "FET",
    "AXS",
-   "SUI"
+   "SUI",
+   "POL",
+   "TON",
+   "SHIB",
+   "RENDER",
+   "INJ",
+   "LINK",
+   "RUNE"
   ],
   "compare": [
    "ALGO-ETC",
@@ -199,7 +206,11 @@
    "OP-POL",
    "ARB-BCH",
    "GRT-VET",
-   "AXS-BCH"
+   "AXS-BCH",
+   "HBAR-XLM",
+   "SAND-TON",
+   "ATOM-INJ",
+   "LDO-UNI"
   ],
   "lesson": [
    17,
@@ -221,11 +232,20 @@
    25,
    7,
    9,
-   12
+   12,
+   14,
+   8,
+   34,
+   32,
+   5,
+   3
   ],
   "poll": [
    "GAME",
-   "INFRA"
+   "INFRA",
+   "PAY",
+   "MEME",
+   "AI"
   ],
   "dyk": [
    "ALGO",
@@ -239,17 +259,20 @@
    "BNB",
    "AAVE",
    "HBAR",
-   "XMR"
+   "XMR",
+   "DOGE",
+   "ZEC"
   ],
   "category": [
    "DEFI",
    "AI",
    "L1",
    "INFRA",
-   "L2"
+   "L2",
+   "GAME"
   ]
  },
- "seq": 1060,
+ "seq": 1086,
  "post_history": [
   {
    "ts": 1794767220,
