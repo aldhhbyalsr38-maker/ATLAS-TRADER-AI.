@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798779568.3301907,
+ "last_attempt_ts": 1798810999.127147,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -18,7 +18,13 @@
    "CRV",
    "INJ",
    "XRP",
-   "POL"
+   "POL",
+   "SHIB",
+   "AXS",
+   "XLM",
+   "BCH",
+   "UNI",
+   "LINK"
   ],
   "compare": [
    "ALGO-ETC",
@@ -195,7 +201,10 @@
    "PEPE-SOL",
    "DOGE-SOL",
    "ATOM-UNI",
-   "VET-XMR"
+   "VET-XMR",
+   "AVAX-PEPE",
+   "IMX-XMR",
+   "ICP-TIA"
   ],
   "lesson": [
    15,
@@ -208,13 +217,22 @@
    24,
    12,
    22,
-   18
+   18,
+   10,
+   2,
+   0,
+   34,
+   7,
+   1
   ],
   "poll": [
    "MEME",
    "PAY",
    "INFRA",
-   "L2"
+   "L2",
+   "DEFI",
+   "GAME",
+   "AI"
   ],
   "dyk": [
    "ALGO",
@@ -238,14 +256,19 @@
    "LTC",
    "INJ",
    "ARB",
-   "SUI"
+   "SUI",
+   "FIL",
+   "POL",
+   "AVAX"
   ],
   "category": [
    "MEME",
-   "AI"
+   "AI",
+   "L2",
+   "L1"
   ]
  },
- "seq": 1164,
+ "seq": 1190,
  "post_history": [
   {
    "ts": 1794767220,
