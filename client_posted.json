@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798763533.2165403,
+ "last_attempt_ts": 1798779568.3301907,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -11,7 +11,14 @@
    "FET",
    "IMX",
    "ATOM",
-   "BTC"
+   "BTC",
+   "SOL",
+   "AAVE",
+   "RENDER",
+   "CRV",
+   "INJ",
+   "XRP",
+   "POL"
   ],
   "compare": [
    "ALGO-ETC",
@@ -183,17 +190,31 @@
    "AAVE-TRX",
    "BTC-NEAR",
    "DOGE-SAND",
-   "BNB-NEAR"
+   "BNB-NEAR",
+   "NEAR-TIA",
+   "PEPE-SOL",
+   "DOGE-SOL",
+   "ATOM-UNI",
+   "VET-XMR"
   ],
   "lesson": [
    15,
    30,
    33,
-   14
+   14,
+   13,
+   28,
+   25,
+   24,
+   12,
+   22,
+   18
   ],
   "poll": [
    "MEME",
-   "PAY"
+   "PAY",
+   "INFRA",
+   "L2"
   ],
   "dyk": [
    "ALGO",
@@ -215,13 +236,16 @@
    "XRP",
    "ATOM",
    "LTC",
-   "INJ"
+   "INJ",
+   "ARB",
+   "SUI"
   ],
   "category": [
-   "MEME"
+   "MEME",
+   "AI"
   ]
  },
- "seq": 1138,
+ "seq": 1164,
  "post_history": [
   {
    "ts": 1794767220,
