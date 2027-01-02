@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798839363.248603,
+ "last_attempt_ts": 1798857486.0769668,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -30,7 +30,14 @@
    "OP",
    "TIA",
    "DOT",
-   "WLD"
+   "WLD",
+   "SUI",
+   "VET",
+   "NEAR",
+   "ETC",
+   "TON",
+   "PEPE",
+   "TRX"
   ],
   "compare": [
    "ALGO-ETC",
@@ -214,7 +221,12 @@
    "ATOM-LDO",
    "DOT-UNI",
    "DOT-ZEC",
-   "POL-TON"
+   "POL-TON",
+   "SAND-TIA",
+   "ALGO-TRX",
+   "LDO-LTC",
+   "TIA-UNI",
+   "GRT-SUI"
   ],
   "lesson": [
    15,
@@ -239,11 +251,20 @@
    5,
    20,
    3,
-   26
+   26,
+   11,
+   23,
+   29,
+   16,
+   8,
+   32,
+   17
   ],
   "poll": [
    "PAY",
-   "MEME"
+   "MEME",
+   "L1",
+   "INFRA"
   ],
   "dyk": [
    "ALGO",
@@ -273,17 +294,20 @@
    "AVAX",
    "UNI",
    "ADA",
-   "DOT"
+   "DOT",
+   "TON",
+   "APT"
   ],
   "category": [
    "MEME",
    "AI",
    "L2",
    "L1",
-   "INFRA"
+   "INFRA",
+   "DEFI"
   ]
  },
- "seq": 1216,
+ "seq": 1242,
  "post_history": [
   {
    "ts": 1794767220,
