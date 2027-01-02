@@ -1,6 +1,6 @@
 {
  "last_post_ts": 1797996159.0177665,
- "last_attempt_ts": 1798857486.0769668,
+ "last_attempt_ts": 1798882070.516079,
  "post_log": [],
  "sent_hashes": {},
  "used": {
@@ -37,7 +37,14 @@
    "ETC",
    "TON",
    "PEPE",
-   "TRX"
+   "TRX",
+   "MANA",
+   "ALGO",
+   "ETH",
+   "HBAR",
+   "FIL",
+   "ARB",
+   "LTC"
   ],
   "compare": [
    "ALGO-ETC",
@@ -226,45 +233,23 @@
    "ALGO-TRX",
    "LDO-LTC",
    "TIA-UNI",
-   "GRT-SUI"
+   "GRT-SUI",
+   "HBAR-LTC",
+   "NEAR-SAND",
+   "NEAR-TON"
   ],
   "lesson": [
-   15,
-   30,
-   33,
-   14,
-   13,
-   28,
-   25,
-   24,
-   12,
-   22,
-   18,
-   10,
-   2,
-   0,
-   34,
-   7,
-   1,
-   9,
-   4,
-   5,
-   20,
-   3,
-   26,
-   11,
-   23,
-   29,
-   16,
-   8,
-   32,
-   17
+   19,
+   16
   ],
   "poll": [
    "PAY",
    "MEME",
    "L1",
-   "INFRA"
+   "INFRA",
+   "GAME",
+   "L2",
+   "DEFI"
   ],
   "dyk": [
    "ALGO",
@@ -296,7 +281,10 @@
    "ADA",
    "DOT",
    "TON",
-   "APT"
+   "APT",
+   "SOL",
+   "SAND",
+   "TRX"
   ],
   "category": [
    "MEME",
@@ -304,10 +292,11 @@
    "L2",
    "L1",
    "INFRA",
-   "DEFI"
+   "DEFI",
+   "PAY"
   ]
  },
- "seq": 1242,
+ "seq": 1268,
  "post_history": [
   {
    "ts": 1794767220,
